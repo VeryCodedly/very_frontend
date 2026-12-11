@@ -75,7 +75,7 @@ const formatLessonText = (text?: string): React.ReactNode => {
       return (
         <code
           key={index}
-          className="break-words not-italic px-2 py-0.5 mx-0 rounded-md bg-zinc-900/90 border border-white/10 group-hover:text-lime-400 text-gray-100 font-mono text-[0.95em]"
+          className="break-words not-italic px-2 py-0.5 mx-0 rounded-md bg-zinc-900/90 border border-white/10 group-hover:text-lime-400 group-active:text-lime-400 text-gray-100 font-mono text-[0.95em]"
         >
           {part.slice(1, -1)}
         </code>

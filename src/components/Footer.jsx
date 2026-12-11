@@ -44,7 +44,7 @@ export default function Footer() {
                 <h3 className="text-lime-400 text-xl font-bold mb-2 tracking-[-0.1em]">
                   VeryCodedly{/* <span className="text-xs">™</span> */}
                 </h3>
-                <p className="text-sm text-gray-400/70 leading-4.5 tracking-[-0.09em] sm:tracking-[-0.1em]">
+                <p className="text-sm text-gray-400/70 leading-5 sm:leading-4.5 tracking-[-0.09em] sm:tracking-[-0.1em]">
                   For the curious minds shaping the future, you're in good company here.
                 </p>
               </div>

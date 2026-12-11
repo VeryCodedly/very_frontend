@@ -57,7 +57,7 @@ export default function Footer() {
               <h3 className="text-white text-lg font-semibold tracking-tight">
                 Socials
               </h3>
-              <div className="grid grid-cols-3 gap-y-4 sm:gap-y-5 gap-x-5 mt-2">
+              <div className="grid grid-cols-3 gap-y-4 sm:gap-y-5 gap-x-4 sm:gap-x-5 mt-2">
                 {socials.map(({ icon, link, name }) => (
                   <div key={link} className="relative">
                   <Link
@@ -153,7 +153,7 @@ export default function Footer() {
           <Image
             src="/images/favicon-main.svg"
             alt="VeryCodedly Logo"
-            className="h-[100px] w-[100px] object-contain hover:scale-105 active:scale-75 transition-transform duration-300 brightness-115 saturate-190 contrast-105 hover:brightness-130"
+            className="h-[100px] w-[100px] object-contain hover:scale-105 active:scale-75 transition-transform duration-300 brightness-115 saturate-190 contrast-105 hover:brightness-130 active:brightness-130"
             width={100}
             height={100}
             priority={true}
